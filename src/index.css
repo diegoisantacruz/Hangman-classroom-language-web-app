@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vocabito-bg: #FAF7F2;
+    --vocabito-green: #1B4332;
+    --vocabito-green-dark: #133027;
+    --vocabito-green-light: #E8F5E9;
+    --vocabito-border: #E5E0D8;
+    --vocabito-red: #C62828;
+    --vocabito-red-light: #FFEBEE;
+    --vocabito-gold: #C28B56;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #1F2937;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 700;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Vocábito Card Styling */
+.vocabito-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E0D8;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.vocabito-card-interactive {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E0D8;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vocabito-card-interactive:hover {
+  border-color: #1B4332;
+  box-shadow: 0 8px 24px rgba(27, 67, 50, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes letter-pop {
+  0% {
+    transform: scale(0.7) translateY(4px);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.08) translateY(-1px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-letter-pop {
+  animation: letter-pop 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}

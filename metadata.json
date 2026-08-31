@@ -1,0 +1,7 @@
+{
+  "name": "Hangman Classroom",
+  "description": "Interactive ESL classroom Hangman web app with 3-hint progressive discovery, live Google Sheet syncing, dramatic low-lives tension audio, and classroom leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
